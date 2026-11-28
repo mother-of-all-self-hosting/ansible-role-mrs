@@ -70,6 +70,7 @@
               {{ mrs_container_network }}
           register: mrs_network_deletion_result
           changed_when: mrs_container_network in mrs_network_deletion_result.stdout
+          failed_when: mrs_network_deletion_result.rc != 0 and 'not found' not in mrs_network_deletion_result.stderr
 
 - name: Check existence of MRS local data path
   ansible.builtin.stat:
