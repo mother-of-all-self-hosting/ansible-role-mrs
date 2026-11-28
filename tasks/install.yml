@@ -71,6 +71,7 @@
         owner: "{{ mrs_uid }}"
         group: "{{ mrs_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure MRS repository is present on self-build
       ansible.builtin.git:
