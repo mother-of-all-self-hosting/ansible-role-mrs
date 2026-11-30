@@ -59,6 +59,7 @@
       loop:
         - "{{ mrs_base_path }}/env"
         - "{{ mrs_base_path }}/labels"
+        - "{{ mrs_base_path }}/config.yml"
         - "{{ devture_systemd_docker_base_systemd_path }}/{{ mrs_identifier }}.service"
 
 - name: Determine whether MRS container is stale
